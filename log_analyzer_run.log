@@ -1,0 +1,5 @@
+2026-01-21 12:37:30,025 - INFO - Log Analyzer started
+2026-01-21 12:37:30,042 - INFO - Log file read successfully: 50000 lines
+2026-01-21 12:37:30,511 - INFO - Graph saved
+2026-01-21 12:37:30,712 - INFO - HTML report generated
+2026-01-21 12:37:30,712 - INFO - Log Analyzer completed

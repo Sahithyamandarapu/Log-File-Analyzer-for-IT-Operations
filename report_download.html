@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Server Log Analysis Dashboard</title>
+<style>
+body {
+    margin: 0;
+    font-family: Segoe UI, Arial;
+    background: #f9fafb;
+    color: #111827;
+}
+header {
+    background: linear-gradient(90deg,#2563eb,#22c55e,#ec4899);
+    color: white;
+    padding: 22px;
+    text-align: center;
+    font-size: 26px;
+}
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px;
+}
+.cards {
+    display: flex;
+    gap: 25px;
+}
+.card {
+    flex: 1;
+    background: white;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+.blue { color: #2563eb; }
+.red { color: #dc2626; }
+.section {
+    margin-top: 40px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th {
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 12px;
+}
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+.chart {
+    margin-top: 25px;
+    text-align: center;
+}
+.chart img {
+    max-width: 100%;
+    border-radius: 12px;
+}
+.download {
+    margin-top: 40px;
+    text-align: center;
+}
+.download a {
+    background: #22c55e;
+    color: white;
+    padding: 14px 26px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<header>🚀 Server Log Analysis Dashboard</header>
+
+<div class="container">
+
+<div class="cards">
+    <div class="card">
+        <h4>Total Requests</h4>
+        <h1 class="blue">50000</h1>
+    </div>
+    <div class="card">
+        <h4>Total Errors</h4>
+        <h1 class="red">24974</h1>
+    </div>
+</div>
+
+<div class="section">
+<h3>Error-wise Frequency</h3>
+<table>
+<tr><th>Error Code</th><th>Count</th></tr>
+<tr><td>500</td><td>8426</td></tr><tr><td>403</td><td>8326</td></tr><tr><td>404</td><td>8222</td></tr>
+</table>
+</div>
+
+<div class="section">
+<h3>Top 5 IPs Causing Errors</h3>
+<table>
+<tr><th>IP Address</th><th>Error Count</th></tr>
+<tr><td>192.168.1.68</td><td>298</td></tr><tr><td>192.168.1.18</td><td>292</td></tr><tr><td>192.168.1.89</td><td>292</td></tr><tr><td>192.168.1.49</td><td>285</td></tr><tr><td>192.168.1.76</td><td>282</td></tr>
+</table>
+</div>
+
+<div class="chart">
+<h3>HTTP Error Distribution</h3>
+<img src="error_distribution.png">
+</div>
+
+
+
+</div>
+</body>
+</html>
